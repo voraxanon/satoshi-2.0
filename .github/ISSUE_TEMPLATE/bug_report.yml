@@ -1,0 +1,12 @@
+﻿name: Bug report
+description: Report unexpected behavior
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and steps to reproduce.
+      placeholder: Steps, expected vs observed result
+    validations:
+      required: true
